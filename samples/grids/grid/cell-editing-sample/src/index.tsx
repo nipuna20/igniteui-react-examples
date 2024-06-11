@@ -114,7 +114,7 @@ export default class Sample extends React.Component<any, any> {
         const field: string = this.grid1.getColumnByVisibleIndex(colIndex).field;
         const key = field + "_" + cell.id.rowID;
         let index = 0;
-        for(const i of (this.roleplayDataStats as any)){
+        for(const i of (this.roleplayTreeGridData as any)){
             if(uniqueValues.indexOf(i[field]) === -1 )
             {
                 cellValues.push(<><IgrSelectItem selected={e.dataContext.cell.value == i[field]}
